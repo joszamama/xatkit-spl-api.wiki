@@ -1,7 +1,5 @@
 ###  The topic of this Master's thesis is about trying to solve the following RQ: **Can SPL techniques be used to improve the creation of Chatbots in an internal confederation context?**
 
-For this, we have addressed 4 main aspects:
-
 ### Problem: 
 
 Hierarchization of bots and modularization of bot systems. If I need to update a piece of information shared by several bots, I have to go one by one making the change.
