@@ -13,4 +13,8 @@ Confederative network of bots, individual, isolated, very expert in specific top
 By having the information isolated, it is easier to train and if we need to add a new module we don't have to affect all the bots.
 
 ### TL;DR
-We are going to define an SPL of bots, which will be then created with xatkit to create a network of bots that query each other through the confidence measure.
+We are going to define an SPL of bots, which will be then created with [Xatkit](https://github.com/xatkit-bot-platform) to create a network of bots that query each other through the confidence measure. Following the PICOT framework for RQ, we want to address:
+
+Does a bot trained with several types of information perform better than several bots trained with only one type of information? Example: Bot A trained with a football book and a tennis book vs Bot B trained with the same football book and Bot C trained with the same tennis book.
+
+If I have an urgent change in training information that I have used for several bots, how does it affect the botnet? Example: I own a chain of restaurants that have shared products with each other. Each restaurant has a web chatbot for menu consultation. If I make a change to the price of a shared product, how can I propagate the change to all bots automatically?
