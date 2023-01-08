@@ -13,4 +13,4 @@ Confederative network of bots, individual, isolated, very expert in specific top
 By having the information isolated, it is easier to train and if we need to add a new module we don't have to affect all the bots.
 
 ### TL;DR
-We are going to define an SPL of bots, which I am creating with xatkit to create a network of bots that query each other through the confidence measure.
+We are going to define an SPL of bots, which will be then created with xatkit to create a network of bots that query each other through the confidence measure.
