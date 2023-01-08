@@ -18,3 +18,13 @@ We are going to define an SPL of bots, which will be then created with [Xatkit](
 Does a bot trained with several types of information perform better than several bots trained with only one type of information? Example: Bot A trained with a football book and a tennis book vs Bot B trained with the same football book and Bot C trained with the same tennis book.
 
 If I have an urgent change in training information that I have used for several bots, how does it affect the botnet? Example: I own a chain of restaurants that have shared products with each other. Each restaurant has a web chatbot for menu consultation. If I make a change to the price of a shared product, how can I propagate the change to all bots automatically?
+
+### Scope of the project
+
+In this project we want to develop a framework for the automated construction of bots communicating with each other. The idea is to maximise the isolation and expertise in a very specific topic of each bot, creating modules of concrete and specific information. Furthermore, these modular bots should be extendable by creating a parent-child hierarchy, where if I create a bot B from a bot A and update information in A, B should reflect these changes. For the proof of concept, we will follow the following roadmap:
+	
+1. Creation of several bots with expertise in different topics.
+2. Connecting bots through a gateway.
+3. Redirect the user queries to the best bot.
+4. Duplication of bots via hierarchy.
+5. Updating hierarchies.
